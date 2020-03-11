@@ -5,6 +5,7 @@
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(9).png?raw=true)![]
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(3).png?raw=true)![] 
 
+## This is the page that show when you login. it consist of a navbar, it has the categories, recent order, old order, notification and search. When you hover the mouse on the categories icon it shows subcategories, the same with recent order and old order 
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(10).png?raw=true)
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(5).png?raw=true)![] 
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(6).png?raw=true)![]
