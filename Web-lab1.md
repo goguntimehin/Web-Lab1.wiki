@@ -1,7 +1,10 @@
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(8).png?raw=true)![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11.png?raw=true)![]
 
+
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(9).png?raw=true)![]
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(3).png?raw=true)![] 
+
+![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(10).png?raw=true)
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(5).png?raw=true)![] 
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(6).png?raw=true)![]
 ![](https://github.com/goguntimehin/Web-Lab1/blob/master/Web-Lab1/Documentation/2020-03-11%20(7).png?raw=true)![] 
